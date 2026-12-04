@@ -85,4 +85,4 @@ Al alojamiento se suben solo los archivos `.html`, `sitemap.xml`, `robots.txt` y
 
 ## Pendiente del cliente
 
-- **Página de hipnosis clínica:** tiene apartados antiguos que repiten o contradicen el texto nuevo. Son «¿La hipnosis clínica es lo que vemos en la televisión?», «¿Es válida para todo el mundo?», «¿Cómo se hace una sesión?» y «¿Es efectiva?». Estamos esperando la respuesta de Begoña para saber si se quitan.
+- **Página de hipnosis clínica:** resuelto el 04/12/2026. Paloma confirma que queda tal como está en local.
