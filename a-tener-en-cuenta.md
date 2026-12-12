@@ -8,7 +8,7 @@ La web nueva se publicará en `https://www.psicologoslangreo.es/`, el dominio de
 
 Abre Claude Code en la carpeta `agente-webs` y escribe:
 
-> Voy a publicar la web de Psicólogos Langreo en **[nombre del alojamiento]**. Lee `proyectos/web_psicologos_langreo_2026-10-22/a-tener-en-cuenta.md` y prepárame todo lo que pone para ese alojamiento.
+> Voy a publicar la web de Psicólogos Langreo en **[nombre del alojamiento]**. Lee `proyectos/psicologos-langreo/web_psicologos_langreo_2026-10-22/a-tener-en-cuenta.md` y prepárame todo lo que pone para ese alojamiento.
 
 La IA te preparará los archivos. Tú solo tendrás que subirlos y hacer las comprobaciones del final.
 
@@ -23,6 +23,8 @@ Desde el 20/11/2026, todas las páginas llevan esta línea para que Google no in
 ```
 
 **El día que la web pase a `psicologoslangreo.es` hay que borrarla de las 14 páginas.** Si se queda puesta, Google sacará la web de sus resultados y la consulta dejará de aparecer en las búsquedas.
+
+**Hecho el 08/12/2026:** la línea ya no está en ninguna de las 14 páginas.
 
 ### 1. Redirecciones de la web antigua (lo más importante)
 
